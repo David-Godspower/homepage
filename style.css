@@ -6,43 +6,96 @@
 body{
     background-color: white;
 }
-.hero{
-    height: 500px;
-    margin: 20px;
-    display: flex;
-    justify-content: space-around;
-    clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%);
-    background-color: lightblue;
+.hero-background-teal {
+  background-color: #1297b4;
+  height: 450px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%);
+  position: relative;
+}
+
+.hero-content {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  max-width: 1000px;
+  width: 90%;
+  position: relative;
+  top: 50px;
+}
+
+/* 3. The Image Box */
+.profile-card {
+  position: relative;
+  flex-shrink: 0;
+  z-index: 2; 
+  box-shadow: 10px 10px 25px rgba(0,0,0,0.2);
+}
+
+.profile-img {
+  width: 400px;
+  height: 450px;
+  object-fit: cover;
+  display: block;
+}
+
+.profile-name {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  color: white;
+  font-family: 'Playfair Display', serif; 
+  font-size: 3rem;
+  margin: 0;
+}
+.about-card {
+  background-color: white;
+  padding: 60px 50px 60px 100px; 
+  margin-left: -70px;
+  margin-top: 50px;
+  z-index: 1;
+  box-shadow: 5px 5px 20px rgba(0,0,0,0.1);
+}
+
+.about-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.about-text {
+  font-family: sans-serif;
+  line-height: 1.6;
+  color: #333;
+}
+
+.about-socials {
+  display: flex;
+  gap: 20px;
+  justify-content: flex-end;
+  font-size: 1.5rem;
+  margin-top: 20px;
+}
+@media (max-width: 850px) {
+  .hero-content {
+    flex-direction: column;
     align-items: center;
-}
-.hero-content{
-    display: flex;
-    flex-direction: row;
-    position: relative;
-    gap: 20px;
-    padding: 15px;
-}
-.hero h1{
-    font-size: 48px;
-    position: absolute;
     top: 20px;
-    left: 20px;
-    color: white;
-    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
-}
-.hero-image{
-    width: 500px;
-    position: relative;
-    height: 300px;
-    z-index: 2;
-    overflow: hidden;
-}
-.hero-about{
-    flex: 1;
-    background-color: white;
-    z-index: 1;
-    margin-left: -60px;
-    padding: 20px;
+  }
+  
+  .about-card {
+    margin-left: 0;
+    margin-top: -30px; 
+    padding: 50px 30px;
+  }
+  
+  .profile-img {
+    width: 100%;
+    max-width: 400px;
+  }
 }
 footer{
     background-color: lightblue;
