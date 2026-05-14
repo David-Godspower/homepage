@@ -130,10 +130,11 @@ body{
     object-fit: cover;
     border-radius: 4px;
 }
-.project-container{
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: 30px;
+.projects-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 40px;
+  padding: 0 50px;
 }
 footer{
     background-color: lightblue;
